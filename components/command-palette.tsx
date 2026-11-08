@@ -136,7 +136,7 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
         group: "Actions",
         icon: Download,
         run: () => {
-          window.open("/Matsetsebane-Mojapelo-CV.pdf", "_blank");
+          window.open("/Plaza_Mojapelo_CV.pdf", "_blank");
           portfolioEvent("cv");
         },
       },

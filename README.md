@@ -32,6 +32,6 @@ npm run start
 ## Replace Placeholders
 
 - Replace the three holographic photo placeholders in the Hero, About, and Contact sections.
-- Replace `/public/Matsetsebane-Mojapelo-CV.pdf` with the final CV.
+- Replace `/public/Plaza_Mojapelo_CV.pdf` with the final CV. The previous filename is kept as a compatibility alias.
 - Update `constants/site.ts` with real GitHub, LinkedIn, WhatsApp, project URLs, and project details.
 - Add real project screenshots where the cards currently show screenshot placeholders.

@@ -24,8 +24,8 @@ export function Hero() {
               Explore my work <ArrowDown size={16} />
             </Button>
             <a
-              href="/Matsetsebane-Mojapelo-CV.pdf"
-              download="Matsetsebane-Mojapelo-CV.pdf"
+              href="/Plaza_Mojapelo_CV.pdf"
+              download="Plaza_Mojapelo_CV.pdf"
               className="magnetic inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-white/10 px-5 py-2 text-sm font-semibold text-white transition hover:border-cyan-300/40 hover:bg-cyan-300/10"
             >
               Download CV <Download size={16} />

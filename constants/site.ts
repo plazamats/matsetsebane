@@ -32,7 +32,7 @@ export const languages = [
 export const technologies = [...languages];
 
 export const socialLinks = [
-  { label: "GitHub", href: "https://github.com/", icon: GitBranch },
+  { label: "GitHub", href: "https://github.com/plazamats", icon: GitBranch },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/matsetsebane-plaza-mojapelo-96a520344", icon: BriefcaseBusiness },
   { label: "Email", href: "mailto:matsetsebanep@gmail.com", icon: Mail },
 ];
@@ -87,6 +87,12 @@ export const projects: PortfolioProject[] = [
     description: "A Java 17 console application for managing books, members, and librarians, with JDBC and PostgreSQL persistence, borrowing and reservations, overdue fines, and role-based access.",
     technologies: ["Java 17", "JDBC", "PostgreSQL", "Maven", "JUnit 5"],
     repoUrl: "https://github.com/plazamats/library",
+  },
+  {
+    title: "ShopSphere",
+    description: "A desktop e-commerce system with a Swing client, multi-threaded TCP server, shared protocol module, JDBC data access, and PostgreSQL persistence.",
+    technologies: ["Java 17", "Swing", "TCP Sockets", "JDBC", "PostgreSQL", "Maven", "JUnit 5"],
+    repoUrl: "https://github.com/plazamats/shopsphere",
   },
   {
     title: "Mimi Video Call Backend",
@@ -179,6 +185,22 @@ export const projectExtras: Record<
       { label: "Architecture", value: "Layered" },
     ],
   },
+  ShopSphere: {
+    tagline: "A secure desktop commerce platform with transactional checkout",
+    highlights: [
+      "Swing client communicates with a multi-threaded TCP server through a shared, filtered Java serialization protocol",
+      "Customer workflows cover registration, profiles, addresses, carts, wishlists, orders, and product reviews",
+      "Transactional checkout locks inventory, restores stock on cancellation, and prevents duplicate processing with idempotency",
+      "Simulated payments support success, decline, insufficient funds, refunds, and duplicate-payment handling without storing full card numbers",
+      "Admin and super-admin dashboards manage products, categories, orders, inventory, reports, audit logs, roles, and system settings",
+      "PBKDF2 password hashing, session expiration, login lockout, permission checks, and input validation protect account workflows",
+    ],
+    metrics: [
+      { label: "Modules", value: "3" },
+      { label: "Persistence", value: "PostgreSQL" },
+      { label: "Runtime", value: "Java 17" },
+    ],
+  },
   "Mimi Video Call Backend": {
     tagline: "Real-time signaling and partner matching for video calls",
     highlights: [
@@ -236,7 +258,7 @@ const aboutResponse = [
 ];
 const skillsResponse = [`Core stack: ${languages.join(", ")}.`];
 const projectsResponse = [
-  "Featured: The Guild, FNB Mzansi Matrix, Student Records System, Car Parking Ticket System, Library Management System, Mimi Video Call Backend.",
+  "Featured: The Guild, FNB Mzansi Matrix, Student Records System, Car Parking Ticket System, Library Management System, ShopSphere, Mimi Video Call Backend.",
 ];
 
 export const terminalResponses: Record<string, string[]> = {
@@ -249,8 +271,8 @@ export const terminalResponses: Record<string, string[]> = {
     "The Guild is a Flutter community platform helping young people and small businesses connect, find jobs, post gigs, trade, and grow. It brings together real-time chat, a marketplace, profiles, groups, and a shared timeline. Scroll to the featured section for the full breakdown.",
   ],
   contact: ["Email: matsetsebanep@gmail.com | WhatsApp: 0677231506 | Or use the contact form below. Replies are fast."],
-  socials: ["GitHub: https://github.com/ | LinkedIn: https://www.linkedin.com/in/matsetsebane-plaza-mojapelo-96a520344"],
-  resume: ["Download my CV here: /Matsetsebane-Mojapelo-CV.pdf"],
+  socials: ["GitHub: https://github.com/plazamats | LinkedIn: https://www.linkedin.com/in/matsetsebane-plaza-mojapelo-96a520344"],
+  resume: ["Download my CV here: /Plaza_Mojapelo_CV.pdf"],
   whoami: ["matsetsebanep@gmail.com. Run 'hire' to change that."],
   hire: [
     "Excellent choice.",

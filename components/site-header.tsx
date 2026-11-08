@@ -79,7 +79,7 @@ export const SiteHeader = memo(function SiteHeader() {
           </motion.button>
 
           <motion.a
-            href="/Matsetsebane-Mojapelo-CV.pdf"
+            href="/Plaza_Mojapelo_CV.pdf"
             className="neon-border hidden min-h-10 items-center gap-2 rounded-md border border-white/10 bg-white/[.06] px-3 text-sm font-semibold text-cyan-50 transition hover:bg-white/10 sm:inline-flex"
             whileHover={{ scale: 1.05, y: -2 }}
             whileTap={{ scale: 0.97 }}

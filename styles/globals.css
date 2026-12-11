@@ -4,47 +4,127 @@
 
 :root {
   color-scheme: dark;
+  --canvas: #070b14;
+  --accent: #67e8f9;
 }
 
 html {
-  background: #0b1220;
+  background: var(--canvas);
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
 }
 
 body {
   min-width: 320px;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
   background:
-    radial-gradient(circle at 15% 10%, rgba(76, 201, 255, 0.14), transparent 34rem),
-    radial-gradient(circle at 85% 40%, rgba(168, 85, 247, 0.1), transparent 36rem),
-    #0b1220;
+    radial-gradient(ellipse at 82% 4%, rgba(34, 211, 238, .11), transparent 38rem),
+    radial-gradient(ellipse at 8% 54%, rgba(139, 92, 246, .08), transparent 42rem),
+    linear-gradient(rgba(103, 232, 249, .012) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(103, 232, 249, .012) 1px, transparent 1px),
+    var(--canvas);
+  background-size: auto, auto, 48px 48px, 48px 48px, auto;
+  color: #f1f0e7;
+}
+
+::selection { background: rgba(103, 232, 249, .34); color: white; }
+
+:focus-visible {
+  outline: 2px solid #67e8f9;
+  outline-offset: 3px;
+}
+
+/* Keep shared components aligned with the portfolio's cyan and violet palette. */
+[class*="text-cyan-"] { color: var(--accent) !important; }
+[class*="border-cyan-"] { border-color: rgba(103, 232, 249, .3) !important; }
+[class*="bg-cyan-"] { background-color: rgba(103, 232, 249, .1) !important; }
+[class*="text-violet-"] { color: #c4b5fd !important; }
+[class*="border-violet-"] { border-color: rgba(167, 139, 250, .28) !important; }
+#projects button[aria-pressed="true"] { background: #67e8f9 !important; border-color: #67e8f9 !important; color: #07111d !important; }
+#home a.bg-cyan-300 { background: #67e8f9 !important; color: #07111d !important; }
+#home a.bg-cyan-300:hover { background: #a5f3fc !important; }
+.header-cv { background: #67e8f9 !important; border-color: #a5f3fc !important; color: #07111d !important; }
+.header-cv:hover { background: #a5f3fc !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+@keyframes introScanBeam {
+  0% { transform: translateY(-20vh); opacity: 0; }
+  20% { opacity: 0.35; }
+  80% { opacity: 0.35; }
+  100% { transform: translateY(115vh); opacity: 0; }
+}
+
+@keyframes introSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes introRecPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+.intro-scan-beam {
+  background: linear-gradient(to bottom, transparent, rgba(103, 232, 249, 0.08), transparent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .intro-scan-beam {
+    animation: introScanBeam 3.2s linear infinite;
+  }
+  .intro-reel-ring {
+    animation: introSpin 12s linear infinite;
+  }
+  .intro-reel-ring-reverse {
+    animation: introSpin 18s linear infinite reverse;
+  }
+  .intro-rec-dot {
+    animation: introRecPulse 1.4s ease-in-out infinite;
+  }
+}
+
+/* Native <dialog> modal scroll containment & backdrop */
+dialog.case-study-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.case-study-dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(3, 5, 9, 0.72);
+  backdrop-filter: blur(8px);
 }
 
 @layer components {
   .section-shell {
     position: relative;
-    padding: 7rem 1rem;
+    padding: 6.5rem 1.25rem;
   }
 
   .section-inner {
     width: 100%;
-    max-width: 80rem;
+    max-width: 84rem;
     margin: 0 auto;
   }
 
   .glass {
     border: 1px solid rgba(255, 255, 255, 0.1);
-    background: rgba(17, 27, 42, 0.82);
+    background: rgba(11, 20, 35, 0.8);
     backdrop-filter: blur(18px);
   }
 
   .aurora-text {
-    background: linear-gradient(110deg, #fff, #7dd3fc 45%, #c084fc);
+    background: linear-gradient(110deg, #fff, #67e8f9 48%, #a78bfa);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
   }
 
   .neon-border {
-    box-shadow: 0 0 24px rgba(76, 201, 255, 0.1);
+    box-shadow: 0 0 24px rgba(103, 232, 249, 0.12);
   }
 
   .holo-shimmer {

@@ -99,20 +99,22 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
   const items = useMemo<Item[]>(() => {
     const nav: Item[] = [
       { id: "nav-home", label: "Home", hint: "Hero", group: "Navigate", icon: Home, run: () => scrollToSection("home") },
-      { id: "nav-about", label: "About Me", hint: "Focus areas & stats", group: "Navigate", icon: User, run: () => scrollToSection("about") },
-      { id: "nav-skills", label: "Skills", hint: "Technology stack", group: "Navigate", icon: Wrench, run: () => scrollToSection("skills") },
-      { id: "nav-guild", label: "The Guild", hint: "Featured product", group: "Navigate", icon: Boxes, run: () => scrollToSection("theguild") },
-      { id: "nav-process", label: "Engineering Process", hint: "How software gets built", group: "Navigate", icon: Layers, run: () => scrollToSection("process") },
+      { id: "nav-about", label: "About Me", hint: "Education & engineering focus", group: "Navigate", icon: User, run: () => scrollToSection("about") },
       { id: "nav-projects", label: "Projects", hint: "Project showcase", group: "Navigate", icon: Code2, run: () => scrollToSection("projects") },
-      { id: "nav-timeline", label: "Timeline", hint: "The journey so far", group: "Navigate", icon: Rocket, run: () => scrollToSection("timeline") },
-      { id: "nav-shiplog", label: "Ship Log", hint: "Commit activity heatmap", group: "Navigate", icon: Activity, run: () => scrollToSection("shiplog") },
-      { id: "nav-certs", label: "Certifications", hint: "Credentials", group: "Navigate", icon: Award, run: () => scrollToSection("certifications") },
-      { id: "nav-terminal", label: "Terminal", hint: "Interactive command line", group: "Navigate", icon: TerminalSquare, run: () => scrollToSection("terminal") },
-      { id: "nav-testimonials", label: "Testimonials", hint: "What people say", group: "Navigate", icon: MessageSquareQuote, run: () => scrollToSection("testimonials") },
+      { id: "nav-guild", label: "The Guild", hint: "Featured product", group: "Navigate", icon: Boxes, run: () => scrollToSection("theguild") },
+      { id: "nav-skills", label: "Skills", hint: "Technology stack", group: "Navigate", icon: Wrench, run: () => scrollToSection("skills") },
       { id: "nav-contact", label: "Contact", hint: "Get in touch", group: "Navigate", icon: Mail, run: () => scrollToSection("contact") },
     ];
 
     const actions: Item[] = [
+      {
+        id: "act-intro",
+        label: "Replay Intro Reel",
+        hint: "Cinematic sequence",
+        group: "Actions",
+        icon: Sparkles,
+        run: () => window.dispatchEvent(new CustomEvent("portfolio:replay-intro")),
+      },
       {
         id: "act-matrix",
         label: "Enter the Matrix",
@@ -146,7 +148,7 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
         hint: "Open email draft",
         group: "Actions",
         icon: Sparkles,
-        run: () => (window.location.href = "mailto:hello@matsetsebane.dev?subject=Let's%20build%20something"),
+        run: () => (window.location.href = "mailto:matsetsebanep@gmail.com?subject=Let's%20build%20something"),
       },
     ];
 
@@ -306,6 +308,7 @@ function PaletteDialog({
                     </p>
                   )}
                   <button
+                    type="button"
                     data-index={i}
                     onMouseMove={() => setActive(i)}
                     onClick={() => execute(item)}

@@ -38,17 +38,10 @@ export const socialLinks = [
 ];
 
 export const focusAreas = [
-  { title: "Full-Stack Development", icon: Boxes, text: "Complete web platforms, from database schema and APIs to deployed, pixel-perfect interfaces." },
-  { title: "Product Engineering", icon: Smartphone, text: "Reliable digital products shaped around clear user needs, thoughtful interactions, and maintainable architecture." },
-  { title: "Backend & APIs", icon: Server, text: "Well-designed services and REST APIs with authentication, realtime channels, and clean domain logic." },
-  { title: "Cloud & DevOps", icon: Cloud, text: "Cloud-powered deployments with CI/CD pipelines, observability, and infrastructure that scales with the product." },
-];
-
-export const stats = [
-  { label: "Projects Completed", value: 18, suffix: "+" },
-  { label: "Technologies Mastered", value: 7, suffix: "" },
-  { label: "Years Building", value: 2, suffix: "+" },
-  { label: "Apps Shipped", value: 7, suffix: "+" },
+  { title: "Mobile product development", icon: Smartphone, text: "Building Flutter experiences with real product workflows, from community and work discovery to merchant inventory and sales." },
+  { title: "Java application systems", icon: Boxes, text: "Designing client/server applications with clear domain models, persistent data, and desktop interfaces." },
+  { title: "Backend & realtime", icon: Server, text: "Connecting clients to services through APIs, sockets, WebRTC signaling, and realtime data streams." },
+  { title: "Cloud connected products", icon: Cloud, text: "Using Firebase authentication, Firestore, and Storage to support accounts, shared data, and media." },
 ];
 
 export type PortfolioProject = {
@@ -60,16 +53,10 @@ export type PortfolioProject = {
 
 export const projects: PortfolioProject[] = [
   {
-    title: "The Guild",
-    description: "A cross-platform Flutter community platform that connects young people, entrepreneurs, and freelancers to find work, post gigs, trade products and services, and grow together.",
-    technologies: ["Flutter", "Dart", "Firebase", "Firestore"],
-    repoUrl: "https://github.com/plazamats/the_guild",
-  },
-  {
-    title: "FNB Mzansi Matrix",
-    description: "A Flutter merchant banking and bookkeeping platform for South African township businesses, combining inventory, sales capture, financial insights, and microloan readiness.",
-    technologies: ["Flutter", "Firebase", "Firestore", "Voice NLP"],
-    repoUrl: "https://github.com/plazamats/fnb",
+    title: "Enterprise IAM Platform",
+    description: "A multi-tenant identity and access management platform built with Java 21, Spring Boot, and a React admin console. It covers authentication, optional MFA, role permissions, access requests, tenant boundaries, and audit history.",
+    technologies: ["Java 21", "Spring Boot", "Spring Security", "PostgreSQL", "Redis", "React", "TypeScript", "Docker"],
+    repoUrl: "https://github.com/plazamats/enterprise",
   },
   {
     title: "Student Records System",
@@ -95,6 +82,18 @@ export const projects: PortfolioProject[] = [
     repoUrl: "https://github.com/plazamats/shopsphere",
   },
   {
+    title: "The Guild",
+    description: "A cross-platform Flutter community platform that connects young people, entrepreneurs, and freelancers to find work, post gigs, trade products and services, and grow together.",
+    technologies: ["Flutter", "Dart", "Firebase", "Firestore"],
+    repoUrl: "https://github.com/plazamats/the_guild",
+  },
+  {
+    title: "FNB Mzansi Matrix",
+    description: "A Flutter merchant banking and bookkeeping platform for South African township businesses, combining inventory, sales capture, financial insights, and microloan readiness.",
+    technologies: ["Flutter", "Firebase", "Firestore", "Voice NLP"],
+    repoUrl: "https://github.com/plazamats/fnb",
+  },
+  {
     title: "Mimi Video Call Backend",
     description: "A Node.js signaling server for Mimi, a video calling app. It coordinates WebRTC offers, answers, and ICE candidates over Socket.IO, matches users, and manages call rooms.",
     technologies: ["Node.js", "Socket.IO", "WebRTC", "REST API"],
@@ -110,6 +109,21 @@ export const projectExtras: Record<
     metrics: { label: string; value: string }[];
   }
 > = {
+  "Enterprise IAM Platform": {
+    tagline: "Identity, roles, permissions, and audit for multiple organizations",
+    highlights: [
+      "Authentication flows include verified email, JWT sessions with rotating refresh tokens, password reset, and optional TOTP multi-factor authentication",
+      "Tenant-aware organizations with five system roles and configurable roles with granular permissions",
+      "Access requests can be submitted, commented on, approved, or rejected with a recorded history",
+      "React and TypeScript admin console for users, organizations, roles, access requests, and audit events",
+      "The repository documents its architecture, security controls, verification status, and local setup steps",
+    ],
+    metrics: [
+      { label: "Runtime", value: "Java 21" },
+      { label: "Frontend", value: "React + TS" },
+      { label: "Database", value: "PostgreSQL" },
+    ],
+  },
   "The Guild": {
     tagline: "A shared digital economy for community growth",
     highlights: [
@@ -240,12 +254,6 @@ export const devProcess = [
   { title: "Iterate", icon: RefreshCw, metric: "Metrics, feedback, refactoring" },
 ];
 
-export const processMetrics = [
-  { label: "Test Coverage Discipline", value: "90%+", width: "w-[90%]" },
-  { label: "Lighthouse Performance", value: "95+", width: "w-[95%]" },
-  { label: "Uptime On Shipped Apps", value: "99.9%", width: "w-[99%]" },
-];
-
 export const timeline = [
   { date: "Foundation", title: "Code Craft", text: "Started with Java and web fundamentals, learning algorithms, clean structure, and the discipline of writing code other people can read." },
   { date: "Expansion", title: "Full-Stack Products", text: "Levelled up across JavaScript, HTML, CSS, and SQL, shipping complete products from schema to polished interface." },
@@ -258,7 +266,7 @@ const aboutResponse = [
 ];
 const skillsResponse = [`Core stack: ${languages.join(", ")}.`];
 const projectsResponse = [
-  "Featured: The Guild, FNB Mzansi Matrix, Student Records System, Car Parking Ticket System, Library Management System, ShopSphere, Mimi Video Call Backend.",
+  "Featured Java work: Enterprise IAM Platform, Student Records System, Car Parking Ticket System, Library Management System, and ShopSphere. Other projects include The Guild, FNB Mzansi Matrix, and Mimi Video Call Backend.",
 ];
 
 export const terminalResponses: Record<string, string[]> = {

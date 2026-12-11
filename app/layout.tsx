@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     template: "%s | Matsetsebane Mojapelo",
   },
   description:
-    "Portfolio for Matsetsebane Mojapelo, a second-year ICT: Applications Development student at CPUT and software developer building web platforms, APIs, and cloud-powered products.",
+    "Portfolio of Matsetsebane Mojapelo, a Cape Town software developer and second-year ICT Applications Development student at CPUT. Explore mobile apps, Java systems, web projects, and his CV.",
   keywords: [
     "Matsetsebane Mojapelo",
     "Software Developer",
@@ -38,17 +38,16 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Matsetsebane Mojapelo" }],
   openGraph: {
-    title: "Matsetsebane Mojapelo | Product-minded Software Developer",
+    title: "Matsetsebane Mojapelo | Software Developer",
     description:
-      "A portfolio showcasing thoughtful full-stack web platforms, robust APIs, and cloud-powered software systems.",
+      "A selection of mobile apps, Java applications, and backend projects by Matsetsebane Mojapelo, an ICT Applications Development student at CPUT.",
     type: "website",
     url: "https://matsetsebane.dev",
-    images: [{ url: "/og-image.svg", width: 1200, height: 630, alt: "Matsetsebane Mojapelo portfolio" }],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: "Matsetsebane Mojapelo",
-    description: "Software Developer crafting scalable web platforms, mobile apps, and APIs.",
+    description: "Cape Town software developer and CPUT ICT Applications Development student. View projects and CV.",
   },
 };
 
@@ -67,23 +66,21 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     jobTitle: "Software Developer",
     url: "https://matsetsebane.dev",
     sameAs: [
-      "https://github.com/",
+      "https://github.com/plazamats",
       "https://www.linkedin.com/in/matsetsebane-plaza-mojapelo-96a520344",
     ],
-    knowsAbout: ["Java", "JavaScript", "HTML", "CSS", "SQL"],
+    knowsAbout: ["Flutter", "Dart", "Java", "JavaScript", "Firebase", "SQL", "Python"],
   };
 
   return (
     <html lang="en" className={`dark scroll-smooth ${inter.variable}`}>
       <head>
-        {/* Preconnect hints for any remaining external resources */}
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
         />
       </head>
-      <body className="bg-abyss text-white antialiased font-sans">{children}</body>
+      <body className="bg-abyss text-white antialiased">{children}</body>
     </html>
   );
 }

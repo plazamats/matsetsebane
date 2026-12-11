@@ -34,6 +34,7 @@ export function RocketTop() {
       {(show || launching) && (
         <motion.button
           key="rocket"
+          type="button"
           onClick={launch}
           aria-label="Launch back to top"
           initial={{ opacity: 0, y: 24, scale: 0.8 }}

@@ -1,13 +1,20 @@
-import { focusAreas, stats } from "@/constants/site";
+import { BookOpen, Cpu, MapPin, School } from "lucide-react";
+import { focusAreas } from "@/constants/site";
 import { Section, SectionHeading, Cards } from "./_shared";
+
+const profile = [
+  { label: "Study", value: "ICT: Applications Development", icon: BookOpen },
+  { label: "Institution", value: "Cape Peninsula University of Technology", icon: School },
+  { label: "Based in", value: "Cape Town, South Africa", icon: MapPin },
+  { label: "Current focus", value: "Mobile, Java & backend systems", icon: Cpu },
+];
 
 export function About() {
   return (
     <Section id="about">
-      <SectionHeading eyebrow="About" title="A developer in the making, driven by curiosity." text="I’m a second-year ICT: Applications Development student at CPUT, learning to turn ideas into useful, dependable software. I care about the whole product: clear requirements, resilient systems, and interfaces that feel effortless." />
-      <div className="mb-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
-        {stats.map((stat) => <div key={stat.label} className="glass rounded-lg p-4 text-center"><p className="text-2xl font-semibold text-white">{stat.value}{stat.suffix}</p><p className="mt-1 text-xs text-slate-400">{stat.label}</p></div>)}
-      </div>
+      <SectionHeading eyebrow="A little about me" title="I learn by building useful software." text="I’m a second-year ICT: Applications Development student at CPUT. I enjoy taking a problem from an early idea to a working app, and learning the product and technical details along the way." />
+      <div className="mb-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">{profile.map(({ label, value, icon: Icon }) => <article key={label} className="glass rounded-xl border border-white/[.08] p-4 transition hover:-translate-y-0.5 hover:border-cyan-200/30"><div className="flex items-center justify-between"><span className="font-mono text-[9px] uppercase tracking-[.16em] text-slate-400">{label}</span><Icon size={15} className="text-cyan-200" /></div><p className="mt-4 text-sm font-medium leading-5 text-white">{value}</p></article>)}</div>
+      <div className="mb-4 flex items-center gap-3 font-mono text-[10px] uppercase tracking-[.18em] text-slate-500"><span className="h-px w-6 bg-cyan-300/50" />Engineering focus</div>
       <Cards items={focusAreas} />
     </Section>
   );

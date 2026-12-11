@@ -15,8 +15,8 @@ const config: Config = {
         "neon-violet": "rgba(168, 85, 247, 0.5)",
       },
       fontFamily: {
-        sans: ["var(--font-geist-sans)", "Inter", "system-ui", "sans-serif"],
-        mono: ["var(--font-geist-mono)", "JetBrains Mono", "monospace"],
+        sans: ["var(--font-sans)", "Arial", "sans-serif"],
+        mono: ["ui-monospace", "SFMono-Regular", "Consolas", "monospace"],
       },
       boxShadow: {
         glow: "0 0 80px rgba(76,201,255,.24)",

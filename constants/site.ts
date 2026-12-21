@@ -53,6 +53,12 @@ export type PortfolioProject = {
 
 export const projects: PortfolioProject[] = [
   {
+    title: "LOGISTIQ",
+    description: "A fleet and delivery management platform built with Java 21 and Spring Boot. It brings vehicle and driver records, shipments, route planning, delivery tracking, maintenance, and expenses into one workspace.",
+    technologies: ["Java 21", "Spring Boot", "Spring Security", "React", "TypeScript", "PostgreSQL", "Redis", "RabbitMQ", "Docker"],
+    repoUrl: "https://github.com/plazamats/logistic",
+  },
+  {
     title: "Enterprise IAM Platform",
     description: "A multi-tenant identity and access management platform built with Java 21, Spring Boot, and a React admin console. It covers authentication, optional MFA, role permissions, access requests, tenant boundaries, and audit history.",
     technologies: ["Java 21", "Spring Boot", "Spring Security", "PostgreSQL", "Redis", "React", "TypeScript", "Docker"],
@@ -109,6 +115,21 @@ export const projectExtras: Record<
     metrics: { label: string; value: string }[];
   }
 > = {
+  LOGISTIQ: {
+    tagline: "Fleet, dispatch, and delivery operations in one workspace",
+    highlights: [
+      "Manage vehicles, drivers, maintenance schedules, and operating expenses",
+      "Create and dispatch shipments, plan routes, and follow delivery status updates",
+      "Spring Boot REST and WebSocket services with role-based access control",
+      "React and TypeScript interface backed by PostgreSQL, Redis, and RabbitMQ",
+      "Docker Compose setup for running the application and its supporting services locally",
+    ],
+    metrics: [
+      { label: "Backend", value: "Spring Boot" },
+      { label: "Frontend", value: "React + TS" },
+      { label: "Data", value: "PostgreSQL" },
+    ],
+  },
   "Enterprise IAM Platform": {
     tagline: "Identity, roles, permissions, and audit for multiple organizations",
     highlights: [
@@ -266,15 +287,16 @@ const aboutResponse = [
 ];
 const skillsResponse = [`Core stack: ${languages.join(", ")}.`];
 const projectsResponse = [
-  "Featured Java work: Enterprise IAM Platform, Student Records System, Car Parking Ticket System, Library Management System, and ShopSphere. Other projects include The Guild, FNB Mzansi Matrix, and Mimi Video Call Backend.",
+  "Featured work: LOGISTIQ, a Java 21 and Spring Boot fleet and delivery platform; Enterprise IAM Platform; Student Records System; Car Parking Ticket System; Library Management System; ShopSphere; The Guild; FNB Mzansi Matrix; and Mimi Video Call Backend.",
 ];
 
 export const terminalResponses: Record<string, string[]> = {
-  help: ["Available commands: about, skills, projects, guild, contact, socials, resume, whoami, hire, warp, matrix, sudo, clear"],
+  help: ["Available commands: about, skills, projects, logistiq, guild, contact, socials, resume, whoami, hire, warp, matrix, sudo, clear"],
   about: aboutResponse,
   skills: skillsResponse,
   stack: skillsResponse,
   projects: projectsResponse,
+  logistiq: ["LOGISTIQ is a fleet and delivery management platform built with Java 21, Spring Boot, React, and TypeScript. It brings fleet records, shipments, route planning, delivery tracking, maintenance, and expenses into one workspace."],
   guild: [
     "The Guild is a Flutter community platform helping young people and small businesses connect, find jobs, post gigs, trade, and grow. It brings together real-time chat, a marketplace, profiles, groups, and a shared timeline. Scroll to the featured section for the full breakdown.",
   ],

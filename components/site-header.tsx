@@ -9,7 +9,7 @@ import { useCommandPalette } from "@/components/command-palette";
 const nav = [
   { label: "About", href: "#about" },
   { label: "Projects", href: "#projects" },
-  { label: "The Guild", href: "#theguild" },
+  { label: "LOGISTIQ", href: "#theguild" },
   { label: "Skills", href: "#skills" },
   { label: "Contact", href: "#contact" },
 ];

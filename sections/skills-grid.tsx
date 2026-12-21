@@ -4,11 +4,11 @@ import { Section, SectionHeading } from "./_shared";
 
 const skillInfo: Record<string, { area: string; use: string; projects: string[] }> = {
   Flutter: { area: "Cross platform apps", use: "Mobile product development", projects: ["The Guild", "FNB Mzansi Matrix"] },
-  Java: { area: "Application systems", use: "Client/server, Spring Boot & desktop development", projects: ["Enterprise IAM Platform", "ShopSphere", "Library Management System", "Student Records System"] },
+  Java: { area: "Application systems", use: "Client/server, Spring Boot & desktop development", projects: ["LOGISTIQ", "Enterprise IAM Platform", "ShopSphere", "Library Management System", "Student Records System"] },
   CSS: { area: "Web interfaces", use: "Layout, visual systems, responsive styling", projects: [] },
   HTML: { area: "Web foundations", use: "Semantic page structure", projects: [] },
-  JavaScript: { area: "Web & backend", use: "Application logic, Node.js & React services", projects: ["Enterprise IAM Platform", "Mimi Video Call Backend"] },
-  SQL: { area: "Data systems", use: "PostgreSQL & relational persistence", projects: ["Enterprise IAM Platform", "ShopSphere", "Library Management System", "Student Records System"] },
+  JavaScript: { area: "Web & backend", use: "Application logic, Node.js & React services", projects: ["LOGISTIQ", "Enterprise IAM Platform", "Mimi Video Call Backend"] },
+  SQL: { area: "Data systems", use: "PostgreSQL & relational persistence", projects: ["LOGISTIQ", "Enterprise IAM Platform", "ShopSphere", "Library Management System", "Student Records System"] },
   Python: { area: "Programming", use: "Scripting and core programming", projects: [] },
 };
 

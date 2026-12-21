@@ -21,16 +21,13 @@ export const metadata: Metadata = {
     template: "%s | Matsetsebane Mojapelo",
   },
   description:
-    "Portfolio of Matsetsebane Mojapelo, a Cape Town software developer and second-year ICT Applications Development student at CPUT. Explore mobile apps, Java systems, web projects, and his CV.",
+    "Portfolio of Matsetsebane Mojapelo, a Cape Town software developer and third-year ICT Applications Development student at CPUT. Explore mobile apps, Java systems, web projects, and his CV.",
   keywords: [
     "Matsetsebane Mojapelo",
     "Software Developer",
     "Cape Peninsula University of Technology",
     "ICT Applications Development",
     "Java",
-    "JavaScript",
-    "HTML",
-    "CSS",
     "SQL",
     "Python",
     "Web Platforms",

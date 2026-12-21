@@ -101,7 +101,7 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
       { id: "nav-home", label: "Home", hint: "Hero", group: "Navigate", icon: Home, run: () => scrollToSection("home") },
       { id: "nav-about", label: "About Me", hint: "Education & engineering focus", group: "Navigate", icon: User, run: () => scrollToSection("about") },
       { id: "nav-projects", label: "Projects", hint: "Project showcase", group: "Navigate", icon: Code2, run: () => scrollToSection("projects") },
-      { id: "nav-guild", label: "The Guild", hint: "Featured product", group: "Navigate", icon: Boxes, run: () => scrollToSection("theguild") },
+      { id: "nav-logistiq", label: "LOGISTIQ", hint: "Featured logistics platform", group: "Navigate", icon: Boxes, run: () => scrollToSection("theguild") },
       { id: "nav-skills", label: "Skills", hint: "Technology stack", group: "Navigate", icon: Wrench, run: () => scrollToSection("skills") },
       { id: "nav-contact", label: "Contact", hint: "Get in touch", group: "Navigate", icon: Mail, run: () => scrollToSection("contact") },
     ];

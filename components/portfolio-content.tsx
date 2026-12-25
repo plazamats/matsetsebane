@@ -16,6 +16,7 @@ import { Footer } from "@/sections/footer";
 import { Hero } from "@/sections/hero";
 import { Projects } from "@/sections/projects";
 import { SkillsGrid } from "@/sections/skills-grid";
+import { AiDevelopment } from "@/sections/ai-development";
 
 export function PortfolioContent() {
   const [introActive, setIntroActive] = useState(true);
@@ -35,6 +36,7 @@ export function PortfolioContent() {
             <Projects />
             <FeaturedProject />
             <SkillsGrid />
+            <AiDevelopment />
             <Contact />
           </main>
           <Footer />

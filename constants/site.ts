@@ -20,13 +20,10 @@ import {
 export const role = "Software Developer";
 
 export const languages = [
-  "Flutter",
   "Java",
-  "CSS",
-  "HTML",
-  "JavaScript",
-  "SQL",
+  "Flutter",
   "Python",
+  "SQL",
 ];
 
 export const technologies = [...languages];
@@ -283,7 +280,7 @@ export const timeline = [
 ];
 
 const aboutResponse = [
-  "Matsetsebane Mojapelo is a second-year ICT: Applications Development student at Cape Peninsula University of Technology and software developer building web platforms, robust APIs, and cloud-powered products.",
+  "Matsetsebane Mojapelo has completed his second year of ICT: Applications Development at Cape Peninsula University of Technology and starts third year next month. He builds mobile apps, backend APIs, and cloud-connected products.",
 ];
 const skillsResponse = [`Core stack: ${languages.join(", ")}.`];
 const projectsResponse = [
